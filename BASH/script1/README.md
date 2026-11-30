@@ -21,12 +21,3 @@ Gestion des erreurs, journalisation et génération automatique de rapports.
 ## Utilisation en production
 
 Diagnostic rapide et inventaire des serveurs Linux.
-## Code du script
-
-![Code Bash](01-code-script.png)
-
-## Résultat de l'exécution
-
-![Résultat du script](02-resultat-execution.png)
-
-Le test confirme la récupération et l'affichage du nom du serveur debian-srv01.
